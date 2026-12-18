@@ -1,0 +1,13 @@
+# Checkpoint transfer — development environment continuity
+
+Effective 18 December 2026. Applies to every subsequent Super WrestleFest checkpoint and fresh conversation.
+
+1. Carry the existing infrastructure recovery folder and the private START HERE Aseprite recovery note alongside the game handover, file register, branch and commit. Keep exact private Drive links in the private handover, not new public commits.
+2. On entry, inspect the actual current working environment. If Aseprite already exists, verify it. Otherwise download the saved working Linux x86_64 CLI application from the private recovery folder and restore it in a fresh directory. Use the trusted archive SHA-256 from the private note. Never assume a previous conversation's local paths persist.
+3. Use the existing runtime.sh restore helper and the approved verification launcher with all companion scripts. Check version 1.3.18.7-dev, compatible system libraries, approved input checksum, editable layers, frames, timings, tags, save/reopen and pixel-exact exports. Preserve the approved input unchanged. Record actual results and current working path.
+4. Do not recompile as routine recovery. Rebuild only when the saved package is demonstrably unavailable, damaged or incompatible and the exact blocker has been identified. Do not restart historical audits. Do not substitute PNG-only authoring or claim GUI availability.
+5. Before closing a checkpoint, verify the saved runtime and recovery documentation remain accessible and private. If the runtime changes, preserve a new version privately, verify a clean restoration, update its checksum and private recovery note. Carry forward existing tool manifests and resource references without unnecessary duplication.
+6. First fresh conversation after this integration must actually download, restore and test the private runtime without recompilation. Same-conversation clean-directory restoration has been reported successful; cross-conversation restoration is not yet certified. Do not treat a connector file reference alone as a usable local application.
+7. Keep game development branch, mechanics, accepted artwork, modes and protected masters intact. This is infrastructure continuity, not a gameplay milestone.
+
+For recovery script see infrastructure repository aseprite/runtime.sh at commit 3fc2fe0b5d60623786fceecee00038f1f3dbc6aa. Existing verification scripts: game repository commit 72764c2428b9315a1dc75763755b689499b0156b under create-a-pro/cp511/aseprite/. Runtime and artwork are private; never publish them. Existing private Drive infrastructure folder contains START_HERE_ASEPRITE.txt and recovery-tests.tar.gz.
